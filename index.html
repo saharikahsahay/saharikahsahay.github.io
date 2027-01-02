@@ -56,7 +56,10 @@ h3{font-size:clamp(1.45rem,2.5vw,2rem);font-weight:700}
 .lede{color:var(--soft);max-width:54ch;margin-top:12px}
 .case{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:28px clamp(32px,6vw,88px);padding-block:clamp(40px,6vw,72px);border-top:2px solid var(--line);align-items:start}
 .case:first-of-type{margin-top:clamp(36px,5vw,56px)}
-.where{color:var(--soft);margin-bottom:10px}
+.where{color:var(--ink);margin-bottom:22px;line-height:1.45}
+.where strong,.where span{display:block}
+.where strong{font:700 1.25rem/1.3 Gabarito,sans-serif;color:var(--main)}
+.where span{font-weight:500}
 .case p+p,.case h3+p{margin-top:14px}
 .case p{max-width:58ch}
 .fig{margin:0}
@@ -85,8 +88,8 @@ h3{font-size:clamp(1.45rem,2.5vw,2rem);font-weight:700}
 .story li::before{content:"";position:absolute;left:4px;top:0;width:36px;height:36px;border-radius:50%;background:var(--c)}
 .story li.sq::before{border-radius:9px;background:linear-gradient(#fff,#fff) 50%/20px 7px no-repeat,linear-gradient(#fff,#fff) 50%/7px 20px no-repeat,var(--c)}
 .story li.fl::before{height:20px;top:8px;border-radius:10px}
-.story time{color:var(--soft);display:block}
-.story h3{font-size:1.4rem;margin:2px 0 6px}
+.story .role{font-weight:500;margin-bottom:8px}
+.story h3{font-size:1.4rem;margin:5px 0 2px;color:var(--main)}
 .story p{max-width:58ch}
 
 .kit{border-top:2px solid var(--line)}
@@ -135,7 +138,7 @@ h3{font-size:clamp(1.45rem,2.5vw,2rem);font-weight:700}
 
   <article class="case">
     <div>
-      <p class="where">Amazon, Health and Safety Specialist Intern, summer 2026</p>
+      <p class="where"><strong>Amazon</strong><span>Health and Safety Specialist Intern</span></p>
       <h3>Getting people to speak up about safety</h3>
       <p>Amazon had a program for associates to give safety feedback, but few people used it. I surveyed more than 100 people to find out why. The reasons were language barriers, low awareness, and no incentives.</p>
       <p>I presented what I found to senior site leadership, then led the rollout with area managers in a building of more than 3,700 associates. I also built the dashboards that showed which areas were falling behind, and wrote the guide for whoever came next.</p>
@@ -149,7 +152,7 @@ h3{font-size:clamp(1.45rem,2.5vw,2rem);font-weight:700}
 
   <article class="case">
     <div>
-      <p class="where">Advocare Moda Gynecology, Medical Assistant, April 2026 to now</p>
+      <p class="where"><strong>Advocare Moda Gynecology</strong><span>Medical Assistant</span></p>
       <h3>Making room for more patients on Mondays</h3>
       <p>I manage patient flow for 25 to 30 visits a day and support procedures like colposcopies and IUD insertions. I tightened up how we room patients and handle intake, and we stayed on time.</p>
       <p>I also check prior authorizations before procedures and route specimens to three different labs, so I see how many small steps sit behind one visit.</p>
@@ -162,7 +165,7 @@ h3{font-size:clamp(1.45rem,2.5vw,2rem);font-weight:700}
 
   <article class="case">
     <div>
-      <p class="where">INVNTSite, Co-Founder and Product Lead, December 2025 to now</p>
+      <p class="where"><strong>INVNTSite</strong><span>Co-Founder and Product Lead</span></p>
       <h3>Replacing the clipboard in the supply closet</h3>
       <p>Clinics and hospital units often count supplies by hand. INVNTSite turns that into a quick digital check, with alerts when something runs low and a view of what gets used.</p>
       <p>It's a working prototype. You'll need to create an account to look around.</p>
@@ -196,10 +199,10 @@ h3{font-size:clamp(1.45rem,2.5vw,2rem);font-weight:700}
 <section class="story" id="story"><div class="wrap">
   <h2>How it all strings together</h2>
   <ol>
-    <li style="--c:var(--rose)"><time>2020 to 2023</time><h3>The Shop by R&amp;S</h3><p>My first business was handmade jewelry. We raised <b>more than $2,000</b> for UNICEF and started Beads of Sonder, which reached <b>over 100 kids</b> through the Children's Home Society of New Jersey.</p></li>
-    <li class="sq" style="--c:var(--mid)"><time>2024 to now</time><h3>Alpha Omega Epsilon</h3><p>In my STEM sorority, I grew our Instagram from <b>1,200 to 1,900 followers</b> and brought in <b>more than $1,500</b> in sponsorships. I also work on risk management for our chapter of over 100 members.</p></li>
-    <li style="--c:var(--gold)"><time>Winter 2025</time><h3>Labcorp</h3><p>I did <b>more than 300 blood draws</b>. I also processed <b>over 450 specimens</b> under OSHA and HIPAA standards.</p></li>
-    <li class="sq" style="--c:var(--main)"><time>May 2027</time><h3>Graduating from Rutgers</h3><p>B.S. in Public Health, with minors in Business Administration and Biological Sciences. <b>3.8 major GPA</b> and Dean's List.</p></li>
+    <li style="--c:var(--rose)"><h3>The Shop by R&amp;S</h3><p class="role">Co-Founder and Director</p><p>My first business was handmade jewelry. We raised <b>more than $2,000</b> for UNICEF and started Beads of Sonder, which reached <b>over 100 kids</b> through the Children's Home Society of New Jersey.</p></li>
+    <li class="sq" style="--c:var(--mid)"><h3>Alpha Omega Epsilon</h3><p class="role">Public Relations and Risk Management</p><p>In my STEM sorority, I grew our Instagram from <b>1,200 to 1,900 followers</b> and brought in <b>more than $1,500</b> in sponsorships. I also work on risk management for our chapter of over 100 members.</p></li>
+    <li style="--c:var(--gold)"><h3>Labcorp</h3><p class="role">Phlebotomy Technician</p><p>I did <b>more than 300 blood draws</b>. I also processed <b>over 450 specimens</b> under OSHA and HIPAA standards.</p></li>
+    <li class="sq" style="--c:var(--main)"><h3>Rutgers University</h3><p class="role">Class of May 2027</p><p>B.S. in Public Health, with minors in Business Administration and Biological Sciences. <b>3.8 major GPA</b> and Dean's List.</p></li>
   </ol>
 </div></section>
 
